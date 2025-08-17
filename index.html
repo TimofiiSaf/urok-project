@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ShopX — Магазин чого-завгодно</title>
+  <link rel="stylesheet" href="./style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Top bar -->
+  <div class="topbar">
+    🚚 Безкоштовна доставка від 1500 грн по Україні
+  </div>
+
+  <!-- Header -->
+  <header class="header container">
+    <a class="logo" href="#">ShopX</a>
+    <nav class="nav">
+      <a href="#catalog">Каталог</a>
+      <a href="#benefits">Переваги</a>
+      <a href="#contact">Контакти</a>
+    </nav>
+    <form class="search" role="search">
+      <input type="search" placeholder="Пошук товарів…" aria-label="Пошук" />
+    </form>
+    <a href="#" class="cart-btn" aria-label="Кошик">🛒 <span class="badge">0</span></a>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero container">
+    <div class="hero__text">
+      <h1>Продавайте або купуйте <span class="accent">будь-що</span> легко</h1>
+      <p>Сучасний онлайн-магазин із швидкою доставкою, надійною оплатою та підтримкою 24/7.</p>
+      <div class="hero__cta">
+        <a href="#catalog" class="btn btn--primary">Перейти в каталог</a>
+        <a href="#benefits" class="btn btn--ghost">Дізнатись більше</a>
+      </div>
+      <ul class="hero__bullets">
+        <li>Оплата карткою, Apple/Google Pay</li>
+        <li>14 днів на повернення</li>
+        <li>Гарантія до 24 міс.</li>
+      </ul>
+    </div>
+    <div class="hero__media">
+      <div class="hero__card">
+        <img src="https://picsum.photos/seed/prod-hero/720/480" alt="Головний товар" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="categories container">
+    <h2>Категорії</h2>
+    <div class="cat-grid">
+      <a class="cat" href="#">
+        <img src="https://picsum.photos/seed/cat1/400/260" alt="">
+        <span>Техніка</span>
+      </a>
+      <a class="cat" href="#">
+        <img src="https://picsum.photos/seed/cat2/400/260" alt="">
+        <span>Одяг</span>
+      </a>
+      <a class="cat" href="#">
+        <img src="https://picsum.photos/seed/cat3/400/260" alt="">
+        <span>Дім та сад</span>
+      </a>
+      <a class="cat" href="#">
+        <img src="https://picsum.photos/seed/cat4/400/260" alt="">
+        <span>Спорт</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- Catalog / Products -->
+  <section id="catalog" class="catalog container">
+    <div class="section-head">
+      <h2>Хіти продажів</h2>
+      <a class="link" href="#">Переглянути всі →</a>
+    </div>
+
+    <div class="grid">
+      <!-- Product card (repeat as needed) -->
+      <article class="card">
+        <div class="card__media">
+          <img src="https://picsum.photos/seed/p1/600/400" alt="Товар 1">
+          <span class="pill">-20%</span>
+        </div>
+        <div class="card__body">
+          <h3 class="card__title">Назва товару 1</h3>
+          <p class="card__desc">Короткий опис товару в два рядки для прикладу.</p>
+          <div class="price">
+            <span class="price__new">1 199 грн</span>
+            <span class="price__old">1 499 грн</span>
+          </div>
+          <div class="card__actions">
+            <button class="btn btn--sm btn--primary">У кошик</button>
+            <button class="btn btn--sm btn--ghost">Детальніше</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card__media">
+          <img src="https://picsum.photos/seed/p2/600/400" alt="Товар 2">
+        </div>
+        <div class="card__body">
+          <h3 class="card__title">Назва товару 2</h3>
+          <p class="card__desc">Лаконічний опис характеристик та переваг.</p>
+          <div class="price">
+            <span class="price__new">2 850 грн</span>
+          </div>
+          <div class="card__actions">
+            <button class="btn btn--sm btn--primary">У кошик</button>
+            <button class="btn btn--sm btn--ghost">Детальніше</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card__media">
+          <img src="https://picsum.photos/seed/p3/600/400" alt="Товар 3">
+        </div>
+        <div class="card__body">
+          <h3 class="card__title">Назва товару 3</h3>
+          <p class="card__desc">Опис для прикладу, що поміщається в два рядки.</p>
+          <div class="price">
+            <span class="price__new">749 грн</span>
+          </div>
+          <div class="card__actions">
+            <button class="btn btn--sm btn--primary">У кошик</button>
+            <button class="btn btn--sm btn--ghost">Детальніше</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card__media">
+          <img src="https://picsum.photos/seed/p4/600/400" alt="Товар 4">
+          <span class="pill pill--new">Новинка</span>
+        </div>
+        <div class="card__body">
+          <h3 class="card__title">Назва товару 4</h3>
+          <p class="card__desc">Ще трішки опису для заповнення.</p>
+          <div class="price">
+            <span class="price__new">999 грн</span>
+          </div>
+          <div class="card__actions">
+            <button class="btn btn--sm btn--primary">У кошик</button>
+            <button class="btn btn--sm btn--ghost">Детальніше</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Benefits -->
+  <section id="benefits" class="benefits container">
+    <div class="benefit">
+      <div class="benefit__icon">⚡</div>
+      <div class="benefit__text">
+        <h3>Швидка доставка</h3>
+        <p>Відправляємо в день замовлення службами Nova Poshta/Укрпошта.</p>
+      </div>
+    </div>
+    <div class="benefit">
+      <div class="benefit__icon">🔒</div>
+      <div class="benefit__text">
+        <h3>Захищена оплата</h3>
+        <p>Оплата карткою або при отриманні. Повернення без зайвих питань.</p>
+      </div>
+    </div>
+    <div class="benefit">
+      <div class="benefit__icon">💬</div>
+      <div class="benefit__text">
+        <h3>Підтримка 24/7</h3>
+        <p>Ми завжди поруч у чаті та телефоном.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter container">
+    <h2>Отримуйте знижки та новинки</h2>
+    <form class="newsletter__form">
+      <input type="email" placeholder="Ваш email" aria-label="Email">
+      <button class="btn btn--primary" type="submit">Підписатись</button>
+    </form>
+    <p class="note">Підписуючись, ви погоджуєтесь з політикою конфіденційності.</p>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact" class="footer">
+    <div class="container footer__grid">
+      <div>
+        <a class="logo logo--footer" href="#">ShopX</a>
+        <p>© 2025 ShopX. Усі права захищено.</p>
+      </div>
+      <div>
+        <h4>Контакти</h4>
+        <ul>
+          <li>+380 (00) 123-45-67</li>
+          <li>support@shopx.ua</li>
+          <li>Київ, вул. Прикладна, 1</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Інфо</h4>
+        <ul>
+          <li><a href="#">Доставка та оплата</a></li>
+          <li><a href="#">Повернення</a></li>
+          <li><a href="#">Політика конфіденційності</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
